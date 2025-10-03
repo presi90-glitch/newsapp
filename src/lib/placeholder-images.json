@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "tech-1",
+      "description": "Abstract visualization of AI neural networks.",
+      "imageUrl": "https://images.unsplash.com/photo-1562575214-da9fcf59b907?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMHRlY2hub2xvZ3l8ZW58MHx8fHwxNzU5NDI4ODgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract technology"
+    },
+    {
+      "id": "politics-1",
+      "description": "A grand conference hall stage set for a global summit.",
+      "imageUrl": "https://images.unsplash.com/photo-1582192730841-2a682d7375f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb25mZXJlbmNlJTIwc3RhZ2V8ZW58MHx8fHwxNzU5MzQzNjkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "conference stage"
+    },
+    {
+      "id": "sports-1",
+      "description": "A sports team celebrating a victory in a packed stadium.",
+      "imageUrl": "https://images.unsplash.com/photo-1623044176625-1284f41bbcb9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdGFkaXVtJTIwY2VsZWJyYXRpb258ZW58MHx8fHwxNzU5NDIzMTc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stadium celebration"
+    },
+    {
+      "id": "business-1",
+      "description": "A modern, bright open-plan office with plants.",
+      "imageUrl": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBvZmZpY2V8ZW58MHx8fHwxNzU5NDUzMDI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern office"
+    },
+    {
+      "id": "world-1",
+      "description": "An ethereal ice cave with light shining through.",
+      "imageUrl": "https://images.unsplash.com/photo-1490143921278-d853145e4977?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxpY2UlMjBjYXZlfGVufDB8fHx8MTc1OTM0NjM3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ice cave"
+    },
+    {
+      "id": "tech-2",
+      "description": "The intricate inner workings of a quantum computer.",
+      "imageUrl": "https://images.unsplash.com/photo-1609151376730-f246ec0b99e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxxdWFudHVtJTIwY29tcHV0ZXJ8ZW58MHx8fHwxNzU5Mzg1MDc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "quantum computer"
+    },
+    {
+      "id": "sports-2",
+      "description": "A marathon runner crossing the finish line.",
+      "imageUrl": "https://images.unsplash.com/photo-1597892657493-6847b9640bac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYXJhdGhvbiUyMHJ1bm5lcnxlbnwwfHx8fDE3NTk0MzUwNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "marathon runner"
+    },
+    {
+      "id": "business-2",
+      "description": "A field of wind turbines at sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1503427073713-8e991db6befe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3aW5kJTIwdHVyYmluZXN8ZW58MHx8fHwxNzU5NDIyMjQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wind turbines"
+    }
+  ]
 }
